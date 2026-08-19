@@ -45,6 +45,6 @@
     <g class="line l2"><text x="40" y="192"><tspan class="out">→ </tspan><tspan class="val">arismet</tspan></text></g>
     <g class="line l3"><text x="40" y="222"><tspan class="prompt">$ </tspan><tspan class="cmd">cat focus.txt</tspan></text></g>
     <g class="line l4"><text x="40" y="246"><tspan class="out">→ </tspan><tspan class="val">frontend · backend · devops · systems</tspan></text></g>
-    <g class="line l5"><text x="40" y="284"><tspan class="prompt">$ </tspan><tspan class="cmd">status --now</tspan><tspan class="out">  → building things @ </tspan><tspan class="val">Wintics</tspan><tspan class="cursor" fill="#38bdf8"> █</tspan></text></g>
+    <g class="line l5"><text x="40" y="284"><tspan class="prompt">$ </tspan><tspan class="cmd">status --now</tspan><tspan class="out">  → building things @ </tspan><tspan class="val">git</tspan><tspan class="cursor" fill="#38bdf8"> █</tspan></text></g>
   </g>
 </svg>
